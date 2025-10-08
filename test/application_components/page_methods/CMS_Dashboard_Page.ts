@@ -7,7 +7,7 @@ import { DatabricksSQLwarehouse } from '../../utilities/databricks_sqlware';
 import { DatabricksFactoryDBFS } from '../../utilities/databricks_dbfs';
 
 
-export class Dashboard_Page {
+export class CMS_Dashboard_Page {
   private page: Page;
   private testInfo: TestInfo;
   private playwrightFactory: PlaywrightFactoryActions;
@@ -20,6 +20,9 @@ export class Dashboard_Page {
   
 
   //**Declare */
+
+  readonly txt_case_id: Locator;
+  readonly txt_case_id_number: Locator;
 
   /**
    * @param {Page} page
@@ -42,8 +45,23 @@ export class Dashboard_Page {
 
     /******************** Page Objects ************************/
 
+    this.txt_case_id=this.page.locator("//*[contains(text(),'Case ID')]")
+    this.txt_case_id_number=this.page.locator("//*[contains(text(),'FIN0000000034')]")
+
+
  }
   
+
+async user_verify_case_id(){
+    await expect(this.txt_case_id).toBeVisible();
+}
+
+async user_clicks_on_case_id_number(strapplicationid : any){
+    
+    await this.page.locator("//*[contains(text(),'"+strapplicationid+"')]").click();
+    
+  
+  }
 
 
   
