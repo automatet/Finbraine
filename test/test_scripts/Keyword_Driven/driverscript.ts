@@ -11,6 +11,7 @@ import { AppInsightsKQLExecutor } from '../../utilities/azure_appinsights';
 import { AzureAppInsights } from '../../application_components/page_apis/azure_appinsights_apis';
 
 import { TUTORIALS_PAGE } from '../../application_components/page_methods/Tutorials_Page';
+import { Login_Page } from '../../application_components/page_methods/CMS_Login_Page';
 
 
 export class DriverScript {
@@ -25,11 +26,13 @@ export class DriverScript {
     container.register('azure_appinsights', new AppInsightsKQLExecutor(container));
     container.register('azure_appinsights_apis', new AzureAppInsights(container));
     
+    
     /* UI Page Methods*/
     
         
     container.register('Tutorials_Page', new TUTORIALS_PAGE(container));
-    
+    container.register('CMS_Login_Page', new Login_Page(container));
+
   
     
     

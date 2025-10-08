@@ -16,10 +16,19 @@ export class Login_Page {
   private databricks_sqlware: DatabricksSQLwarehouse;
   private databricks_dbfs: DatabricksFactoryDBFS;
 
- 
+
   
 
   //**Declare */
+  
+  readonly finbraine_vehicleloan:Locator;
+  readonly EmailID:Locator;
+  readonly password:Locator;
+  readonly Login_btn:Locator;
+
+
+
+
 
   /**
    * @param {Page} page
@@ -39,22 +48,47 @@ export class Login_Page {
     this.dataFactory = container.resolve('dataFactory');
     this.databricks_sqlware = container.resolve('databricks_sqlware');
     this.databricks_dbfs = container.resolve('databricks_dbfs');
+  
+
 
     /******************** Page Objects ************************/
 
- }
+  this.finbraine_vehicleloan=this.page.locator("//*[contains(text(),'finbraine_vehicleloan')]");
+  this.EmailID=this.page.locator("// input[@placeholder='Email']")
+  this.password=this.page.locator("// input[@placeholder='Password']")
+  this.Login_btn=this.page.locator("//*[contains(text(),'Log in')]")
   
+  }
 
 
+  /******************** Page Objects Starts for Create Event Optional Fields************************/
+
+
+
+
+
+async user_launches_application() {
+let url = process.env.APP_URL || " http://4.247.133.66:8069/web/database/selector"
+await this.playwrightFactory.launchApplication(url);
+}
+
+async user_clicks_finbraine_vehicleloan_button(){
+  await this.playwrightFactory.click(this.finbraine_vehicleloan);
+}
+
+async user_enters_emailid(strUsername: string) {
+  await this.playwrightFactory.fill(this.EmailID, strUsername);
+}
   
-
+async user_enters_password(strpassword: string) {
+  await this.playwrightFactory.fill(this.password, strpassword);
+}
   
-
-  
-
+async user_clicks_login_btn(){
+  await this.playwrightFactory.click(this.Login_btn);
+}
 
 
 
 }
-
 
