@@ -59,8 +59,6 @@ async user_verify_case_id(){
 async user_clicks_on_case_id_number(strapplicationid : any){
     
     await this.page.locator("//*[contains(text(),'"+strapplicationid+"')]").click();
-    
-  
   }
 
 

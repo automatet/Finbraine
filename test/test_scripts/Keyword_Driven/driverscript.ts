@@ -14,6 +14,7 @@ import { TUTORIALS_PAGE } from '../../application_components/page_methods/Tutori
 import { Login_Page } from '../../application_components/page_methods/CMS_Login_Page';
 import { CMS_Dashboard_Page } from '../../application_components/page_methods/CMS_Dashboard_Page';
 import { Loan_Application_Tab_Page } from '../../application_components/page_methods/Loan_Application_Tab_Page';
+import { Application_Overview_Page } from '../../application_components/page_methods/Application_Overview_Page';
 
 
 export class DriverScript {
@@ -36,6 +37,7 @@ export class DriverScript {
     container.register('CMS_Login_Page', new Login_Page(container));
     container.register('CMS_Dashboard_Page', new CMS_Dashboard_Page(container));
     container.register('Loan_Application_Tab_Page', new Loan_Application_Tab_Page(container));
+     container.register('Application_Overview_Page', new Application_Overview_Page(container));
     
 
   
