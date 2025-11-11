@@ -154,7 +154,7 @@ export class Loan_Application_Tab_Page {
   readonly added_vehical_branch_name: Locator;
   readonly added_vehical_contact_no: Locator;
   readonly added_distributer_name: Locator;
-  readonly added_distributer_adress: Locator;
+  readonly added_distributer_address: Locator;
   readonly added_vehical_name: Locator;
   readonly added_make_of_vehical: Locator;
   readonly added_quotation_date: Locator;
@@ -174,6 +174,7 @@ export class Loan_Application_Tab_Page {
   readonly added_total_quotation_amount: Locator;
   readonly added_excecutive_name: Locator;
   readonly added_vehical_remark: Locator;
+
   readonly added_verify_by_name: Locator;
   readonly added_verify_by_designation: Locator;
   readonly added_verify_by_comment: Locator;
@@ -186,6 +187,25 @@ export class Loan_Application_Tab_Page {
   readonly agriculture_income_ammount: Locator;
   readonly agriculture_income_save_btn: Locator;
 
+  readonly added_other_income_details_add_data_btn:Locator;
+readonly added_other_income_details_add_line_btn:Locator;
+readonly added_other_income_details_year_fields_btn:Locator;
+readonly added_other_income_details_year:Locator;
+readonly added_other_income_details_amount:Locator;
+readonly added_other_income_details_save_btn:Locator;
+readonly verify_other_income_details_data:Locator;
+
+readonly added_branch_manager_recomendation_remark_comment_field:Locator;
+readonly added_name_in_absence_of_branch_manager:Locator;
+readonly added_comment_in_absence_of_branch_manager:Locator;
+readonly verified_btn:Locator;
+readonly reupload_docs_btn:Locator;
+
+  readonly credit_bureau_title: Locator;
+  readonly credit_bureau_verify_btn: Locator;
+  readonly name_credit_bureau_field: Locator;
+  readonly dob_credit_bureau_field: Locator;
+  readonly upload_your_file_credit_bureau_field: Locator;
 
 
 
@@ -349,7 +369,7 @@ export class Loan_Application_Tab_Page {
     this.added_vehical_branch_name= this.page.locator("//span[@name='customer_branch_name']")
     this.added_vehical_contact_no= this.page.locator("//span[@name='customer_contact_num']")
     this.added_distributer_name= this.page.locator("//span[@name='customer_dealer_name_address']")
-    this.added_distributer_adress= this.page.locator("//span[@name='customer_distributors_address']")
+    this.added_distributer_address= this.page.locator("//span[@name='customer_distributors_address']")
     this.added_vehical_name= this.page.locator("//span[@name='customer_vehicle_name']")
     this.added_make_of_vehical= this.page.locator("//span[@name='customer_vehicle_model']")
     this.added_quotation_date= this.page.locator("//span[@name='customer_quotation_date']")
@@ -380,6 +400,27 @@ export class Loan_Application_Tab_Page {
     this.agriculture_income_year= this.page.locator("//select[@name='wizard_year']");
     this.agriculture_income_ammount= this.page.locator("//input[@name='wizard_amount']");
     this.agriculture_income_save_btn= this.page.locator("//button[@name='save_agricultural_income_wizard']");
+
+    this.added_other_income_details_add_data_btn= this.page.locator("//button[@name='other_income_wizard']")
+    this.added_other_income_details_add_line_btn= this.page.locator('//td[@class="o_field_x2many_list_row_add"]')
+    this.added_other_income_details_year_fields_btn= this.page.locator("//tbody//tr//td//select")
+    this.added_other_income_details_year= this.page.locator("//select[@name='wizard_year']/option[@value='2022']")
+    this.added_other_income_details_amount= this.page.locator("//input[@name='wizard_amount']")
+    this.added_other_income_details_save_btn= this.page.locator("//button[@name='save_other_income_wizard']")
+    this.verify_other_income_details_data= this.page.locator("//div[@name='other_income_ids']")
+    this.added_branch_manager_recomendation_remark_comment_field= this.page.locator("//textarea[@name='branch_manager_recommendation']")
+    this.added_name_in_absence_of_branch_manager= this.page.locator("//input[@name='loan_officer_name']")
+    this.added_comment_in_absence_of_branch_manager= this.page.locator("//textarea[@name='loan_officer_comment']")
+    this.verified_btn= this.page.locator("//*[contains(text(),'VERIFIED')]")
+    this.reupload_docs_btn= this.page.locator("//*[contains(text(),'RE-UPLOAD DOCS')]")
+
+
+    this.credit_bureau_title=this.page.locator("(//span[contains(text(),'Credit Bureau')])[2]")
+    this.credit_bureau_verify_btn=this.page.locator("//*[text()='Credit Bureau']/ancestor::h1//*[text()='Verify']")
+    this.name_credit_bureau_field=this.page.locator("//input[@name='credit_name']")
+    this.dob_credit_bureau_field=this.page.locator("")
+    this.upload_your_file_credit_bureau_field=this.page.locator("//input[@name='uploaded_file']")
+
 
 
  }
@@ -801,9 +842,280 @@ async user_enter_signature(strSignature: string){
 async user_click_vehical_quotation_save_btn(){
   await this.playwrightFactory.click(this.vehical_quotation_save_btn);
 }
-  
 
+async user_verify_added_vehicle_receipt_number(){
+  await expect(this.added_vehical_recipet_no).toBeVisible();
+}
   
+async user_verify_added_vehicle_branch_name(){
+  await expect(this.added_vehical_branch_name).toBeVisible();
+}
+
+async user_verify_added_vehicle_contact_number(){
+  await expect(this.added_vehical_contact_no).toBeVisible();
+}
+
+async user_verify_added_distributor_name(){
+  await expect(this.added_distributer_name).toBeVisible();
+}
+
+async user_verify_added_distributor_address(){
+  await expect(this.added_distributer_address).toBeVisible();
+}
+
+async user_verify_added_vehicle_name(){
+  await expect(this.added_vehical_name).toBeVisible();
+}
+
+async user_verify_added_make_of_vehicle(){
+  await expect(this.added_make_of_vehical).toBeVisible();
+}
+
+async user_verify_added_quotation_date(){
+  await expect(this.added_quotation_date).toBeVisible();
+}
+
+async user_verify_added_ex_showroom_price(){
+  await expect(this.added_ex_showroom_price).toBeVisible();
+}
+
+async user_verify_added_discount(){
+  await expect(this.added_discount).toBeVisible();
+}
+
+async user_verify_added_percentage(){
+  await expect(this.added_percentage).toBeVisible();
+}
+
+async user_verify_added_total_ex_showroom_price(){
+  await expect(this.total_ex_showroom_price).toBeVisible();
+}
+
+async user_verify_added_RTO(){
+  await expect(this.added_RTO).toBeVisible();
+}
+
+async user_verify_added_registration_fee(){
+  await expect(this.added_registration_fee).toBeVisible();
+}
+
+async user_verify_added_other_accessories(){
+  await expect(this.added_other_acccessories).toBeVisible();
+}
+
+async user_verify_added_insurance(){
+  await expect(this.added_insurence).toBeVisible();
+}
+
+async user_verify_added_subsidy(){
+  await expect(this.added_subsidy).toBeVisible();
+}
+
+async user_verify_added_tcs(){
+  await expect(this.added_TCS).toBeVisible();
+}
+
+async user_verify_added_discount_on_road(){
+  await expect(this.added_discount_on_road).toBeVisible();
+}
+
+async user_verify_added_advance_amount(){
+  await expect(this.added_advanced_amount).toBeVisible();
+}
+
+async user_verify_added_proposed_loan_amount(){
+  await expect(this.added_praposed_loan_amount).toBeVisible();
+}
+
+async user_verify_added_total_quotation_amount(){
+  await expect(this.added_total_quotation_amount).toBeVisible();
+}
+
+async user_verify_added_executive_name(){
+  await expect(this.added_excecutive_name).toBeVisible();
+}
+
+async user_verify_added_vehicle_remark(){
+  await expect(this.added_vehical_remark).toBeVisible();
+}
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+async user_verify_credit_bureau_title(){
+    await expect(this.credit_bureau_title).toBeVisible();
+}
+
+async user_click_credit_bureau_verify_button(){
+  await this.playwrightFactory.click(this.credit_bureau_verify_btn);
+}
+
+async user_enters_name_in_credit_bureau_field(strname: string){
+await this.playwrightFactory.fill(this.name_credit_bureau_field, strname);
+}
+
+
+async user_click_upload_your_file_button(){
+  await this.page.evaluate(() => {
+window.scrollBy(1000,1500); // Scroll down
+});
+  await this.upload_your_file_credit_bureau_field.setInputFiles('C:/Credit_Bureau/ABC.pdf');
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+async user_verify_name_in_verify_by_coloumn(){
+  await expect(this.verify_by_name).toBeVisible();
+}
+async user_verify_designation_in_verify_by_coloumn(){
+  await expect(this.verify_by_designation).toBeVisible();
+}
+async user_verify_comment_in_verify_by_coloumn(){
+  await expect(this.verify_by_designation).toBeVisible();
+}
+async user_verify_date_of_verification_in_verify_by_coloumn(){
+  await expect(this.added_date_of_verification).toBeVisible();
+ 
+}
+async user_verify_signature_in_verify_by_coloumn(){
+  await expect(this.verify_by_signature).toBeVisible();
+ 
+}
+async user_click_vehical_quotation_verify_btn(){
+  await this.playwrightFactory.click(this.vehical_quotation_verify_btn);
+}
+ 
+ 
+async user_click_agriculture_income_add_data_btn(){
+  await this.playwrightFactory.click(this.agriculture_income_add_data_btn);
+}
+async user_click_agriculture_income_add_line_btn(){
+  await this.playwrightFactory.click(this.agriculture_income_add_line_btn);
+}
+async user_select_agriculture_income_year(){
+  await this.playwrightFactory.click(this.agriculture_income_year);
+}
+ 
+ 
+async user_select_agriculture_income_ammount(strammount: string){
+  await this.playwrightFactory.fill(this.agriculture_income_ammount, strammount);
+}
+async user_click_agriculture_income_save_btn(){
+  await this.playwrightFactory.click(this.agriculture_income_save_btn);
+}
+async user_verify_agriculture_income_add_data_btn(){
+  await expect(this.agriculture_income_add_data_btn).toBeVisible();
+ 
+}
+ 
+async user_verify_agriculture_income_add_line_btn(){
+  await expect(this.agriculture_income_add_line_btn).toBeVisible();
+ 
+}
+async user_verify_agriculture_income_year(){
+  await expect(this.agriculture_income_year).toBeVisible();
+}
+ 
+ 
+async user_verify_agriculture_income_ammount(strammount: string){
+  await expect(this.agriculture_income_ammount).toBeVisible();
+}
+async user_verify_agriculture_income_save_btn(){
+  await expect(this.agriculture_income_save_btn).toBeVisible()
+}
+async user_click_other_income_details_add_data_btn(){
+  await this.playwrightFactory.click(this.added_other_income_details_add_data_btn);
+}
+ 
+async user_click_income_details_add_line_btn(){
+  await this.playwrightFactory.click(this.added_other_income_details_add_line_btn);
+}
+async user_click_income_details_year_field_btn(){
+  await this.playwrightFactory.click(this.added_other_income_details_year_fields_btn);
+}
+ 
+async user_select_year_from_income_details(){
+  await this.playwrightFactory.click(this.added_other_income_details_year);
+}
+ 
+async user_enter_amount_from_income_details(){
+  await this.playwrightFactory.click(this.added_other_income_details_amount);
+}
+ 
+async user_clicks_income_details_save_btn(){
+  await this.playwrightFactory.click(this.added_other_income_details_save_btn);
+}
+async user_verify_other_income_details_data(){
+  await expect(this.verify_other_income_details_data).toBeVisible();
+}
+async user_enter_comment_in_Branch_Manager_Recommendation_and_Remark(strComment: string){
+  await this.playwrightFactory.fill(this.added_branch_manager_recomendation_remark_comment_field, strComment);
+}
+ 
+async user_enter_name_in_absence_of_branch_manager_field(strComment: string){
+  await this.playwrightFactory.fill(this.added_name_in_absence_of_branch_manager, strComment);
+}
+ 
+async user_enter_comment_in_absence_of_branch_manager_field(strComment: string){
+  await this.playwrightFactory.fill(this.added_comment_in_absence_of_branch_manager, strComment);
+}
+async user_click_verified_btn(){
+  await this.playwrightFactory.click(this.verified_btn);
+}
+ 
+async user_click_reupload_docs_btn(){
+  await this.playwrightFactory.click(this.reupload_docs_btn);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
