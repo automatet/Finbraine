@@ -206,6 +206,35 @@ readonly reupload_docs_btn:Locator;
   readonly name_credit_bureau_field: Locator;
   readonly dob_credit_bureau_field: Locator;
   readonly upload_your_file_credit_bureau_field: Locator;
+  readonly settled_account: Locator;
+  readonly written_account: Locator;
+  readonly ctc_credit_bureau_field: Locator;
+  readonly overdue_amount_pending: Locator;
+  readonly credit_score: Locator;
+  readonly accound_sold: Locator;
+  readonly branch_remarks_on_cibil: Locator;
+  readonly suit_field: Locator;
+  readonly personal_score: Locator;
+  readonly repayment_track: Locator;
+  readonly wilful_defaulter: Locator;
+  readonly add_a_line_credit_bureau_btn: Locator;
+  readonly bank_loan_account_details: Locator;
+  readonly loan_type_credit_bureau: Locator;
+  readonly ownership: Locator;
+  readonly loan_amount: Locator;
+  readonly outstanding_amount:Locator;
+  readonly emi_interest: Locator;
+
+  
+
+  
+
+
+
+
+
+
+
 
 
 
@@ -418,8 +447,31 @@ readonly reupload_docs_btn:Locator;
     this.credit_bureau_title=this.page.locator("(//span[contains(text(),'Credit Bureau')])[2]")
     this.credit_bureau_verify_btn=this.page.locator("//*[text()='Credit Bureau']/ancestor::h1//*[text()='Verify']")
     this.name_credit_bureau_field=this.page.locator("//input[@name='credit_name']")
-    this.dob_credit_bureau_field=this.page.locator("")
-    this.upload_your_file_credit_bureau_field=this.page.locator("//input[@name='uploaded_file']")
+    this.dob_credit_bureau_field=this.page.locator("//input[@name='dob']")
+    this.upload_your_file_credit_bureau_field=this.page.locator("//*[contains(text(),'Upload your file')]/preceding::input[@name='uploaded_file']")
+
+    this.settled_account=this.page.locator("//select[@name='settled_account']")
+    this.written_account=this.page.locator("//select[@name='written_account']")
+    this.ctc_credit_bureau_field=this.page.locator("//input[@name='ctc']")
+    this.overdue_amount_pending=this.page.locator("//input[@name='overdue_amount_pending']")
+    this.credit_score=this.page.locator("//input[@name='credit_vision']")
+    this.accound_sold=this.page.locator("//select[@name='account_sold']")
+    this.branch_remarks_on_cibil=this.page.locator("//input[@name='branch_remarks_on_cibil']")
+    this.suit_field=this.page.locator("//select[@name='suit_field']")
+    this.personal_score=this.page.locator("//input[@name='personal']")
+    this.repayment_track=this.page.locator("//input[@name='credit_repayment_track']")
+    this.wilful_defaulter=this.page.locator("//select[@name='wilful_defaulter']")
+    this.add_a_line_credit_bureau_btn=this.page.locator("//*[contains(text(),'Add a line')]/ancestor::div[@name='cibil_score_data_ids']//*[contains(text(),'Add a line')]")
+    this.bank_loan_account_details=this.page.locator("//input[@name='bank_loan_accounts_details']")
+    this.loan_type_credit_bureau=this.page.locator("//input[@name='loan_type']")
+    this.ownership=this.page.locator("//input[@name='ownership']")
+    this.loan_amount=this.page.locator("//div[@name='loan_amount']//input[@type='text']")
+    this.outstanding_amount=this.page.locator("//div[@name='outstanding_amount']")
+    this.emi_interest=this.page.locator("//input[@name='emi_interest']")
+
+
+    
+
 
 
 
@@ -941,6 +993,8 @@ async user_verify_added_vehicle_remark(){
 
 
 
+
+
  
 
  
@@ -974,16 +1028,112 @@ async user_enters_name_in_credit_bureau_field(strname: string){
 await this.playwrightFactory.fill(this.name_credit_bureau_field, strname);
 }
 
+async user_select_settled_account(){
+  await this.settled_account.selectOption({label:'Yes'});
+}
 
-async user_click_upload_your_file_button(){
-  await this.page.evaluate(() => {
-window.scrollBy(1000,1500); // Scroll down
-});
-  await this.upload_your_file_credit_bureau_field.setInputFiles('C:/Credit_Bureau/ABC.pdf');
+async user_enters_date_of_birth(strdob: string){
+await this.playwrightFactory.fill(this.dob_credit_bureau_field, strdob);
+}
 
+async user_select_written_account(){
+  await this.written_account.selectOption({label:'Yes'});
+}
+
+async user_enters_ctc_in_credit_bureau_field(strctc: string){
+await this.playwrightFactory.fill(this.ctc_credit_bureau_field, strctc);
+}
+
+async user_enters_overdue_amount_pending(stroverdue: string){
+await this.playwrightFactory.fill(this.overdue_amount_pending, stroverdue);
+}
+
+async user_enters_credit_score(strcreditscore: string){
+await this.playwrightFactory.fill(this.credit_score, strcreditscore);
+}
+
+async user_select_account_sold(){
+  await this.accound_sold.selectOption({label:'Yes'});
+}
+
+async user_enters_branch_remarks_on_cibil_if_any(strremarkscibil: string){
+await this.playwrightFactory.fill(this.branch_remarks_on_cibil, strremarkscibil);
+}
+
+async user_select_suit_field(){
+  await this.suit_field.selectOption({label:'Yes'});
+}
+
+async user_enters_personal_score(strpersonalscore: string){
+await this.playwrightFactory.fill(this.personal_score, strpersonalscore);
+}
+
+async user_enters_repayment_track(strrepayment: string){
+await this.playwrightFactory.fill(this.repayment_track, strrepayment);
+}
+
+async user_select_wilful_defaulter(){
+  await this.wilful_defaulter.selectOption({label:'Yes'});
+}
+
+async user_click_verify_button_for_credit_bureau(){
+  await this.playwrightFactory.click(this.credit_bureau_verify_btn);
+}
+
+async user_click_add_a_line_for_credit_bureau(){
+  await this.playwrightFactory.click(this.add_a_line_credit_bureau_btn);
+}
+
+async user_enters_bank_loan_account_details(strloanaccount: string){
+await this.playwrightFactory.fill(this.bank_loan_account_details, strloanaccount);
+}
+
+async user_enters_loan_type_in_credit_bureau(strloantype: string){
+await this.playwrightFactory.fill(this.loan_type_credit_bureau, strloantype);
+}
+
+async user_enters_ownership(strownership: string){
+await this.playwrightFactory.fill(this.ownership, strownership);
+}
+
+async user_enters_loan_amount(strloanamount: string){
+await this.playwrightFactory.fill(this.loan_amount, strloanamount);
+}
+
+async user_enters_outstanding_amount(stroutstandingamount: string){
+await this.playwrightFactory.fill(this.outstanding_amount, stroutstandingamount);
+}
+
+async user_enters_emi_interest(stremi: string){
+await this.playwrightFactory.fill(this.emi_interest, stremi);
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+async user_click_upload_your_file_button(){
+  await this.page.waitForTimeout(3000);
+  await this.page.evaluate(() => {
+window.scrollBy(1800,2000); // Scroll down
+});
+await this.page.pause();
+await this.page.getByRole('button', { name: 'Upload your file' }).click();
+await this.page.getByRole('button', { name: 'Upload your file' }).setInputFiles('ABC.pdf');
+
+
+  //await this.upload_your_file_credit_bureau_field.setInputFiles('C:/Credit_Bureau/ABC.pdf');
+
+}
 
 
 
