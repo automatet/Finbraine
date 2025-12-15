@@ -16,6 +16,11 @@ import { CMS_Dashboard_Page } from '../../application_components/page_methods/CM
 import { Loan_Application_Tab_Page } from '../../application_components/page_methods/Loan_Application_Tab_Page';
 import { Application_Overview_Page } from '../../application_components/page_methods/Application_Overview_Page';
 import { Credit_Decisioning_Page } from '../../application_components/page_methods/Credit_Decisioning_Page';
+import { Loan_Sanction_Page } from '../../application_components/page_methods/Loan_Sanction_Page';
+import { Gold_Loan_Loan_Application_Tab_Page } from '../../application_components/page_methods/Gold_Loan_Loan_Application_Tab_Page';
+import { Gold_Loan_Credit_Decisioning_Page } from '../../application_components/page_methods/Gold_Loan_Credit_Decisioning_Page';
+import { Gold_Loan_Loan_Sanction_Page } from '../../application_components/page_methods/Gold_Loan_Loan_Sanction_Page';
+import { Vehicle_Loan_Salaried_Guarantor_Details_Page } from '../../application_components/page_methods/Vehicle_Loan_Salaried_Guarantor_Details_Page';
 
 
 export class DriverScript {
@@ -38,9 +43,20 @@ export class DriverScript {
     container.register('CMS_Login_Page', new Login_Page(container));
     container.register('CMS_Dashboard_Page', new CMS_Dashboard_Page(container));
     container.register('Loan_Application_Tab_Page', new Loan_Application_Tab_Page(container));
-     container.register('Application_Overview_Page', new Application_Overview_Page(container));
-     container.register('Credit_Decisioning_Page', new Credit_Decisioning_Page(container));
+    container.register('Application_Overview_Page', new Application_Overview_Page(container));
+    container.register('Credit_Decisioning_Page', new Credit_Decisioning_Page(container));
+    container.register('Loan_Sanction_Page', new Loan_Sanction_Page(container));
+    container.register('Gold_Loan_Loan_Application_Tab_Page', new Gold_Loan_Loan_Application_Tab_Page(container));
+    container.register('Gold_Loan_Credit_Decisioning_Page', new Gold_Loan_Credit_Decisioning_Page(container));
+    container.register('Gold_Loan_Loan_Sanction_Page', new Gold_Loan_Loan_Sanction_Page(container));
+    container.register('Vehicle_Loan_Salaried_Guarantor_Details_Page', new Vehicle_Loan_Salaried_Guarantor_Details_Page(container));
+
+
+
+
     
+     
+
 
   
     

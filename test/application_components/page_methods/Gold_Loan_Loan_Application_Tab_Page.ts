@@ -20,10 +20,8 @@ export class Gold_Loan_Loan_Application_Tab_Page {
   
 
   //**Declare */
-  readonly Emp_details_Add_data_btn:Locator;
-  readonly Name_of_firm:Locator;
-  // readonly Address_of_firm:Locator;
-  // readonly Designation_in_the_organization:Locator;
+ 
+  
   readonly joining_date:Locator;
   readonly Remark:Locator;
   //readonly Type_of_organization:Locator;
@@ -54,6 +52,78 @@ export class Gold_Loan_Loan_Application_Tab_Page {
   readonly requested_loan_amount_in_words: Locator;
   readonly loan_period: Locator;
   readonly loan_perposed: Locator;
+  readonly other_income: Locator;
+  readonly agriculture_income: Locator;
+  readonly btn_add_data_for_Membership_Details:Locator;
+  readonly btn_verify_in_membership_Details:Locator;
+  readonly txt_Membership_number_in_Membership_Details:Locator;
+ readonly txt_Name_of_shares_in_Membership_Details:Locator;
+ readonly date_Shares_from_in_Membership_Details:Locator;
+ readonly txt_Existing_share_amounts_in_Membership_Details:Locator ;
+ readonly txt_total_shares_required_inn_Membership_Details:Locator;
+ readonly txt_additional_shares_required_in_Membership_Details:Locator;
+ readonly btn_save_in_Membership_Details:Locator;
+ readonly btn_Add_data_in_Charge_Details: Locator
+ readonly txt_Cibil_Charges_in_Charge_Details: Locator;  
+ readonly txt_Processing_Fee_in_Charge_Details : Locator;
+ readonly txt_gold_custody_charges: Locator;
+ readonly txt_Fees_Charges_in_Charge_Details : Locator;
+ readonly txt_Details_of_Contingent_Charges_in_Charge_Details: Locator; 
+ readonly txt_Penal_Charges_for_Delayed_Payment_in_Charge_Details  : Locator;
+ readonly txt_Other_Penal_Charges_inCharge_Details: Locator;
+ readonly txt_gold_valuation_fee: Locator;
+ readonly txt_gold_audit_fee: Locator;
+ readonly txt_Stamp_Charges_in_Charge_details: Locator; 
+ readonly txt_Foreclosure_Charges_if_applicable_in_Charge_details: Locator; 
+ readonly txt_Charges_for_Switching_Loan_RateType_in_Charge_details: Locator;    
+ readonly txt_Recovery_Overdue_Notice_Charges_in_Charge_details: Locator;    
+ readonly txt_Cheque_ECS_Return_SIExecution_Failed_Charges_in_Charge_details: Locator;  
+ readonly txt_Franking_Charges_in_Charge_details: Locator;
+ readonly btn_save_in_Charge_Details: Locator;
+ readonly btn_verify_in_Charge_Details: Locator;
+ readonly txt_nominee_information_title: Locator;
+ readonly txt_name_in_nominee_information_field: Locator;
+ readonly txt_age_in_nominee_information: Locator;
+ readonly txt_mobile_number_in_nominee_information: Locator;
+ readonly txt_relation_with_applicant_in_nominee_information: Locator;
+ readonly txt_gender_in_nominee_information: Locator;
+ readonly txt_address_in_nominee_information: Locator;
+ readonly txt_gold_ornaments_details_title: Locator;
+ readonly txt_add_data_button_in_gold_ornaments_details: Locator;
+ readonly txt_gold_valuation_certificate_title: Locator;
+ readonly txt_add_a_line_button_for_gold_valuation_certificate: Locator;
+ readonly txt_serial_number_in_gold_valuation_certificate: Locator;
+ readonly txt_particular_description_in_gold_valuation_certificate: Locator;
+ readonly txt_quantity_in_gold_valuation_certificate: Locator;
+ readonly txt_gross_weight_in_gold_valuation_certificate: Locator;
+ readonly txt_purity_in_gold_valuation_certificate: Locator;
+ readonly txt_after_verification_of_purity_in_gold_valuation_certificate: Locator;
+ readonly txt_net_weight_in_gold_valuation_certificate: Locator;
+ readonly txt_rate_per_grams_in_gold_valuation_certificate: Locator;
+ readonly txt_valuation_in_rupee_in_gold_valuation_certificate: Locator; 
+ readonly txt_gold_remark: Locator;
+ readonly txt_date_of_valuation: Locator;
+ readonly txt_gold_valuer_name: Locator;
+ readonly btn_save_button_for_gold_loan: Locator;
+ readonly btn_gold_ornaments_details_verify_button: Locator;
+ readonly txt_branch_manager_recommendation_remark_comment_field:Locator;
+ readonly txt_name_in_absence_of_branch_manager:Locator;
+ readonly txt_comment_in_absence_of_branch_manager:Locator;
+ readonly btn_verified_button:Locator;
+ readonly btn_reupload_docs_button:Locator;
+
+
+
+
+
+
+
+
+
+
+
+
+
   readonly loan_margin: Locator;
   readonly loan_type: Locator;
   readonly type_of_vehical:Locator;
@@ -187,51 +257,11 @@ export class Gold_Loan_Loan_Application_Tab_Page {
   readonly agriculture_income_ammount: Locator;
   readonly agriculture_income_save_btn: Locator;
 
-  readonly added_other_income_details_add_data_btn:Locator;
-readonly added_other_income_details_add_line_btn:Locator;
-readonly added_other_income_details_year_fields_btn:Locator;
-readonly added_other_income_details_year:Locator;
-readonly added_other_income_details_amount:Locator;
-readonly added_other_income_details_save_btn:Locator;
-readonly verify_other_income_details_data:Locator;
 
-readonly added_branch_manager_recomendation_remark_comment_field:Locator;
-readonly added_name_in_absence_of_branch_manager:Locator;
-readonly added_comment_in_absence_of_branch_manager:Locator;
-readonly verified_btn:Locator;
-readonly reupload_docs_btn:Locator;
-
-  readonly credit_bureau_title: Locator;
-  readonly credit_bureau_verify_btn: Locator;
-  readonly name_credit_bureau_field: Locator;
-  readonly dob_credit_bureau_field: Locator;
-  readonly upload_your_file_credit_bureau_field: Locator;
-  readonly settled_account: Locator;
-  readonly written_account: Locator;
-  readonly ctc_credit_bureau_field: Locator;
-  readonly overdue_amount_pending: Locator;
-  readonly credit_score: Locator;
-  readonly accound_sold: Locator;
-  readonly branch_remarks_on_cibil: Locator;
-  readonly suit_field: Locator;
-  readonly personal_score: Locator;
-  readonly repayment_track: Locator;
-  readonly wilful_defaulter: Locator;
-  readonly add_a_line_credit_bureau_btn: Locator;
-  readonly bank_loan_account_details: Locator;
-  readonly loan_type_credit_bureau: Locator;
-  readonly ownership: Locator;
-  readonly loan_amount: Locator;
-  readonly outstanding_amount:Locator;
-  readonly emi_interest: Locator;
 
   
 
   
-
-
-
-
 
 
 
@@ -266,8 +296,7 @@ readonly reupload_docs_btn:Locator;
     //this.joining_date= this.page.getByRole('textbox', { name: 'Joining (Date)' })
     // this.select_date=this.page.getByRole('cell', { name: '1', exact: true }).first()
     // this.Remark=this.page.getByRole('textbox', { name: 'Remarks', exact: true })
-    this.Emp_details_Add_data_btn=this.page.locator('//button[@name="salary_details_wizard"]')
-    this.Name_of_firm=this.page.locator("//input[@name='wizard_company_where_employed']");
+    
     this.adress_of_firm= this.page.locator("//input[@name='wizard_address_of_the_firm']");
     this.designation= this.page.locator("//select[@name='wizard_designation']");
     this.type_of_organization= this.page.locator("//select[@name='wizard_type_of_organisation']");
@@ -301,6 +330,77 @@ readonly reupload_docs_btn:Locator;
     this.requested_loan_amount_in_words= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='customer_loan_amount_in_words']");
     this.loan_period= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='customer_period_in_months']");
     this.loan_perposed= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='purpose_of_loan']");
+    this.other_income=this.page.locator("//label[normalize-space()='Other Income']")
+    this.agriculture_income=this.page.locator("//label[normalize-space()='Agriculture Income']")
+    this.btn_verify_in_membership_Details= this.page.locator('//div[@name="verify_membership_details"]')
+    this.btn_add_data_for_Membership_Details = this.page.locator("//button[@name='membership_details_wizard']//span[contains(text(),'Add Data')]")
+    this.txt_Membership_number_in_Membership_Details = this.page.locator("//input[@name='wizard_membership_number']")
+    this.txt_Name_of_shares_in_Membership_Details = this.page.locator("//input[@name='wizard_no_of_shares']")
+    this.date_Shares_from_in_Membership_Details = this.page.locator('//input[@name="wizard_share_from"]');
+    this.txt_Existing_share_amounts_in_Membership_Details = this.page.locator('//input[@name="wizard_existing_share_amt"]');
+    this.txt_total_shares_required_inn_Membership_Details = this.page.locator('//input[@name="wizard_total_share_req"]');
+    this.txt_additional_shares_required_in_Membership_Details= this.page.locator('//input[@name="wizard_additional_share_req"]')
+    this.btn_save_in_Membership_Details = this.page.locator('//button[@name="save_membership_details"]')
+    this.btn_Add_data_in_Charge_Details =this.page.locator('//button[@name="charges_details_wizard"]//span[contains(text(),"Add Data")]')
+    this.txt_Cibil_Charges_in_Charge_Details = this.page.locator('//input[@name="wizard_cibil_charges"]')
+    this.txt_Processing_Fee_in_Charge_Details = this.page.locator('//input[@name="wizard_processing_fees"]')
+    this.txt_gold_custody_charges = this.page.locator('//input[@name="wizard_gold_custody_charges"]')
+    this.txt_Fees_Charges_in_Charge_Details   = this.page.locator('//input[@name="wizard_fees_charges"]')
+    this.txt_Details_of_Contingent_Charges_in_Charge_Details  = this.page.locator('//input[@name="wizard_contingent_charges"]')
+    this.txt_Penal_Charges_for_Delayed_Payment_in_Charge_Details  = this.page.locator('//input[@name="wizard_penal_charges_percent"]')  
+    this.txt_Other_Penal_Charges_inCharge_Details=  this.page.locator('//input[@name="wizard_other_penal_charges"]')
+    this.txt_gold_valuation_fee=this.page.locator("//input[@name='wizard_gold_valuation_fees']")
+    this.txt_Stamp_Charges_in_Charge_details  = this.page.locator('//input[@name="wizard_stamp_charges"]')
+    this.txt_gold_audit_fee=this.page.locator("//input[@name='wizard_gold_audit_fees']")
+    this.txt_Foreclosure_Charges_if_applicable_in_Charge_details  = this.page.locator('//input[@name="wizard_foreclosure_charges"]')
+    this.txt_Charges_for_Switching_Loan_RateType_in_Charge_details  = this.page.locator('//input[@name="wizard_switching_charges"]')
+    this.txt_Recovery_Overdue_Notice_Charges_in_Charge_details  = this.page.locator('//input[@name="wizard_recovery_charges"]')
+    this.txt_Cheque_ECS_Return_SIExecution_Failed_Charges_in_Charge_details=  this.page.locator('//input[@name="wizard_return_charges"]')
+    this.txt_Franking_Charges_in_Charge_details=  this.page.locator('//input[@name="wizard_franking_charges"]')
+    this.btn_save_in_Charge_Details = this.page.locator("//span[normalize-space()='Save']")
+    this.btn_verify_in_Charge_Details = this.page.locator('//div[@name="verify_membership_details"]')
+    this.txt_nominee_information_title=this.page.locator("//span[normalize-space()='Nominee Information']")
+    this.txt_name_in_nominee_information_field=this.page.locator("//input[@name='nominee_name']")
+    this.txt_age_in_nominee_information=this.page.locator("//input[@name='nominee_age']")
+    this.txt_mobile_number_in_nominee_information=this.page.locator("//input[@name='nominee_mobile_number']")
+    this.txt_relation_with_applicant_in_nominee_information=this.page.locator("//input[@name='nominee_relation_with_applicant']")
+    this.txt_gender_in_nominee_information=this.page.locator("//select[@name='nominee_gender']")
+    this.txt_address_in_nominee_information=this.page.locator("//input[@name='nominee_address']")
+    this.txt_gold_ornaments_details_title=this.page.locator("//span[normalize-space()='Gold Ornaments Details']")
+    this.txt_add_data_button_in_gold_ornaments_details=this.page.locator("//button[@name='gold_valuation_details_wizard']")
+    this.txt_gold_valuation_certificate_title=this.page.locator("//label[normalize-space()='Gold Valuation Certificate']")
+    this.txt_add_a_line_button_for_gold_valuation_certificate=this.page.locator("//*[contains(text(),'Add a line')]/ancestor::div[@name='gold_valuation_details_ids']//*[contains(text(),'Add a line')]")
+    this.txt_serial_number_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_sr_no']")
+    this.txt_particular_description_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_particular_description']")
+    this.txt_quantity_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_quantity']")
+    this.txt_gross_weight_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_gross_weight']")
+    this.txt_purity_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_purity']")
+    this.txt_after_verification_of_purity_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_after_verification_of_purity']")
+    this.txt_net_weight_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_net_weight_converted_into_22_carat']")
+    this.txt_rate_per_grams_in_gold_valuation_certificate=this.page.locator("//input[@name='wizard_rate_of_22_carat']")
+    this.txt_valuation_in_rupee_in_gold_valuation_certificate=this.page.locator("//span[@name='wizard_valuation_in_rupees']")
+    this.txt_gold_remark=this.page.locator("//input[@name='wizard_gold_remark']")
+    this.txt_date_of_valuation=this.page.locator("//input[@name='wizard_date_of_valuation']")
+    this.txt_gold_valuer_name=this.page.locator("//input[@name='wizard_gold_valuer_name']")
+    this.btn_save_button_for_gold_loan=this.page.locator("//button[@name='save_gold_valuation_details']")
+    this.btn_gold_ornaments_details_verify_button=this.page.locator("//*[text()='Gold Ornaments Details']/ancestor::h1//*[text()='Verify']")
+    this.txt_branch_manager_recommendation_remark_comment_field= this.page.locator("//textarea[@name='branch_manager_recommendation']")
+    this.txt_name_in_absence_of_branch_manager= this.page.locator("//input[@name='loan_officer_name']")
+    this.txt_comment_in_absence_of_branch_manager= this.page.locator("//textarea[@name='loan_officer_comment']")
+    this.btn_verified_button= this.page.locator("//*[contains(text(),'VERIFIED')]")
+    this.btn_reupload_docs_button= this.page.locator("//*[contains(text(),'RE-UPLOAD DOCS')]")
+
+    
+    
+
+
+
+
+
+
+
+
+
     this.loan_margin= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='customer_margin']");
     this.loan_type= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='type_of_loan']");
     this.type_of_vehical= this.page.locator("//*[contains(text(),'Requested Loan Amount')]/ancestor::div[@class='o_group outer-box']//*[@name='type_of_vehicle']");
@@ -430,44 +530,12 @@ readonly reupload_docs_btn:Locator;
     this.agriculture_income_ammount= this.page.locator("//input[@name='wizard_amount']");
     this.agriculture_income_save_btn= this.page.locator("//button[@name='save_agricultural_income_wizard']");
 
-    this.added_other_income_details_add_data_btn= this.page.locator("//button[@name='other_income_wizard']")
-    this.added_other_income_details_add_line_btn= this.page.locator('//td[@class="o_field_x2many_list_row_add"]')
-    this.added_other_income_details_year_fields_btn= this.page.locator("//tbody//tr//td//select")
-    this.added_other_income_details_year= this.page.locator("//select[@name='wizard_year']/option[@value='2022']")
-    this.added_other_income_details_amount= this.page.locator("//input[@name='wizard_amount']")
-    this.added_other_income_details_save_btn= this.page.locator("//button[@name='save_other_income_wizard']")
-    this.verify_other_income_details_data= this.page.locator("//div[@name='other_income_ids']")
-    this.added_branch_manager_recomendation_remark_comment_field= this.page.locator("//textarea[@name='branch_manager_recommendation']")
-    this.added_name_in_absence_of_branch_manager= this.page.locator("//input[@name='loan_officer_name']")
-    this.added_comment_in_absence_of_branch_manager= this.page.locator("//textarea[@name='loan_officer_comment']")
-    this.verified_btn= this.page.locator("//*[contains(text(),'VERIFIED')]")
-    this.reupload_docs_btn= this.page.locator("//*[contains(text(),'RE-UPLOAD DOCS')]")
+    
+    
 
 
-    this.credit_bureau_title=this.page.locator("(//span[contains(text(),'Credit Bureau')])[2]")
-    this.credit_bureau_verify_btn=this.page.locator("//*[text()='Credit Bureau']/ancestor::h1//*[text()='Verify']")
-    this.name_credit_bureau_field=this.page.locator("//input[@name='credit_name']")
-    this.dob_credit_bureau_field=this.page.locator("//input[@name='dob']")
-    this.upload_your_file_credit_bureau_field=this.page.locator("//*[contains(text(),'Upload your file')]/preceding::input[@name='uploaded_file']")
-
-    this.settled_account=this.page.locator("//select[@name='settled_account']")
-    this.written_account=this.page.locator("//select[@name='written_account']")
-    this.ctc_credit_bureau_field=this.page.locator("//input[@name='ctc']")
-    this.overdue_amount_pending=this.page.locator("//input[@name='overdue_amount_pending']")
-    this.credit_score=this.page.locator("//input[@name='credit_vision']")
-    this.accound_sold=this.page.locator("//select[@name='account_sold']")
-    this.branch_remarks_on_cibil=this.page.locator("//input[@name='branch_remarks_on_cibil']")
-    this.suit_field=this.page.locator("//select[@name='suit_field']")
-    this.personal_score=this.page.locator("//input[@name='personal']")
-    this.repayment_track=this.page.locator("//input[@name='credit_repayment_track']")
-    this.wilful_defaulter=this.page.locator("//select[@name='wilful_defaulter']")
-    this.add_a_line_credit_bureau_btn=this.page.locator("//*[contains(text(),'Add a line')]/ancestor::div[@name='cibil_score_data_ids']//*[contains(text(),'Add a line')]")
-    this.bank_loan_account_details=this.page.locator("//input[@name='bank_loan_accounts_details']")
-    this.loan_type_credit_bureau=this.page.locator("//input[@name='loan_type']")
-    this.ownership=this.page.locator("//input[@name='ownership']")
-    this.loan_amount=this.page.locator("//div[@name='loan_amount']//input[@type='text']")
-    this.outstanding_amount=this.page.locator("//div[@name='outstanding_amount']")
-    this.emi_interest=this.page.locator("//input[@name='emi_interest']")
+    
+    
 
 
     
@@ -560,25 +628,277 @@ async user_verify_loan_period(){
 async user_verify_loan_purpose(){
   await expect(this.loan_perposed).not.toBeEmpty();
 }
+
+async user_verify_other_income(){
+  await expect(this.other_income).toBeVisible();
+}
+
+async user_verify_agriculture_income(){
+  await expect(this.agriculture_income).toBeVisible();
+}
+
+async user_clicks_add_data_for_Membership_Details(){
+  await this.playwrightFactory.click(this.btn_add_data_for_Membership_Details);
+}
+
+async user_clicks_verify_btn_in_Membership_Details(){
+  await this.playwrightFactory.click(this.btn_verify_in_membership_Details)
+ 
+}
+
+async user_enters_Membership_number_in_Membership_Details(strmembershipnumber:string){
+  await this.playwrightFactory.fill(this.txt_Membership_number_in_Membership_Details,strmembershipnumber);
+}
+ 
+async user_enters_Name_of_shares_Membership_Details(strname:string){
+  await this.playwrightFactory.fill(this.txt_Name_of_shares_in_Membership_Details,strname);
+}
+ 
+async user_enters_shares_from_in_Membership_Details(strdate:string){
+  await this.playwrightFactory.click(this.date_Shares_from_in_Membership_Details);
+  await this.playwrightFactory.fill(this.date_Shares_from_in_Membership_Details,strdate);
+}
+ 
+async user_enters_Existing_share_amounts_in_Membership_Details(stramount: string){
+  await this.playwrightFactory.fill(this.txt_Existing_share_amounts_in_Membership_Details,stramount);
+}
+ 
+async user_enters_total_shares_required_inn_Membership_Details(strtotal:string){
+  await this.playwrightFactory.fill(this.txt_total_shares_required_inn_Membership_Details,strtotal);
+}
+
+async user__additional_shares_required_in_Membership_Details(stradditional: string){
+  await this.playwrightFactory.fill(this.txt_additional_shares_required_in_Membership_Details,stradditional)
+}
+
+async user_clicks_save_in_Membership_Details(){
+  await this.playwrightFactory.click(this.btn_save_in_Membership_Details);
+}
+
+
+
+async user_click_Add_data_in_Charge_details(){
+  await this.playwrightFactory.click( this.btn_Add_data_in_Charge_Details)
+}
+ 
+async user_enters_Cibil_Charges_in_Charge_Details(strcibilcharges:string){
+  await this.playwrightFactory.fill(this.txt_Cibil_Charges_in_Charge_Details,strcibilcharges)
+}
+async user_enters_Processing_Fee_in_Charge_Details(strprocessingfee:string){
+await this.playwrightFactory.fill(this.txt_Processing_Fee_in_Charge_Details,strprocessingfee)
+}
+
+async user_enters_gold_custody_charges(strgoldcustody:string){
+await this.playwrightFactory.fill(this.txt_gold_custody_charges,strgoldcustody)
+}
+
+async user_enters_txt_Fees_Charges_in_Charge_Details(strfeecharges:string){
+ await this.playwrightFactory.fill(this.txt_Fees_Charges_in_Charge_Details,strfeecharges)
+}
+
+async user_enters_Details_of_Contingent_Charges_in_Charge_Details(strcontingent:string){
+  await this.playwrightFactory.fill(this.txt_Details_of_Contingent_Charges_in_Charge_Details,strcontingent);
+}
+
+async user_enters_Penal_Charges_for_Delayed_Payment_in_Charge_Details(strpenal:string){
+  await this.playwrightFactory.fill(this.txt_Penal_Charges_for_Delayed_Payment_in_Charge_Details,strpenal);
+}
+ 
+async user_enters_Other_Penal_Charges_inCharge_Details(strotherpenal:string){
+  await this.playwrightFactory.fill(this.txt_Other_Penal_Charges_inCharge_Details,strotherpenal);
+}
+
+async user_enters_gold_valuation_fee(strgoldvaluationfee:string){
+  await this.playwrightFactory.fill(this.txt_gold_valuation_fee,strgoldvaluationfee);
+}
+
+async user_enters_gold_audit_fee(strgoldauditfee:string){
+  await this.playwrightFactory.fill(this.txt_gold_audit_fee,strgoldauditfee);
+}
+
+async user_enters_Stamp_Charges_in_Charge_details(strstampcharges:string){
+await this.playwrightFactory.fill(this.txt_Stamp_Charges_in_Charge_details,strstampcharges);
+} 
+
+async user_enters_Foreclosure_Charges_if_applicable_in_Charge_details (strforeclosure:string){
+  await this.playwrightFactory.fill(this.txt_Foreclosure_Charges_if_applicable_in_Charge_details,strforeclosure);
+}
+
+async user_enters_Charges_for_Switching_Loan_RateType_in_Charge_details(strswitchingloan: string){
+  await this.playwrightFactory.fill(this.txt_Charges_for_Switching_Loan_RateType_in_Charge_details,strswitchingloan);
+}
+
+async user_enters_Recovery_Overdue_Notice_Charges_in_Charge_details(strrecovery:string){
+  await this.playwrightFactory.fill(this.txt_Recovery_Overdue_Notice_Charges_in_Charge_details,strrecovery);
+}
+async user_enters_Cheque_ECS_Return_SIExecution_Failed_Charges_in_Charge_details(strECS:string){
+  await this.playwrightFactory.fill(this.txt_Cheque_ECS_Return_SIExecution_Failed_Charges_in_Charge_details,strECS);
+}
+async user_enters_Franking_Charges_in_Charge_details(strFranking:string){
+  await this.playwrightFactory.fill(this.txt_Franking_Charges_in_Charge_details,strFranking);
+}
+async user_clicks_save_in_Charge_details(){
+  await this.playwrightFactory.click(this.btn_save_in_Charge_Details)
+ 
+}
+ 
+async user_clicks_verify_btn_in_Charge_details(){
+  await this.page.waitForTimeout(500)
+  await this.playwrightFactory.click(this.btn_verify_in_Charge_Details)
+}
+
+async user_verify_nominee_information_title(){
+  await expect(this.txt_nominee_information_title).toBeVisible();
+}
+
+async user_verify_name_in_nominee_information_field(){
+  await expect(this.txt_name_in_nominee_information_field).not.toBeEmpty();
+}
+
+async user_verify_age_in_nominee_information_field(){
+  await expect(this.txt_age_in_nominee_information).not.toBeEmpty();
+}
+
+async user_verify_mobile_number_in_nominee_information_field(){
+  await expect(this.txt_mobile_number_in_nominee_information).not.toBeEmpty();
+}
+
+async user_verify_relation_with_applicant_in_nominee_information_field(){
+  await expect(this.txt_relation_with_applicant_in_nominee_information).not.toBeEmpty();
+}
+
+async user_verify_gender_in_nominee_information_field(){
+  await expect(this.txt_gender_in_nominee_information).not.toBeEmpty();
+}
+
+async user_verify_address_in_nominee_information_field(){
+  await expect(this.txt_address_in_nominee_information).not.toBeEmpty();
+}
+
+async user_verify_gold_ornaments_details_title(){
+  await expect(this.txt_gold_ornaments_details_title).toBeVisible();
+}
+
+async user_clicks_add_data_button_for_gold_ornaments_details(){
+  await this.playwrightFactory.click(this.txt_add_data_button_in_gold_ornaments_details);
+}
+
+async user_verify_gold_valuation_certificate_title(){
+  await expect(this.txt_gold_valuation_certificate_title).toBeVisible();
+}
+
+async user_click_add_a_line_button_in_gold_ornaments_valuation_details(){
+  await this.playwrightFactory.click(this.txt_add_a_line_button_for_gold_valuation_certificate);
+}
+
+async user_enters_serial_number_in_gold_valuation_certificate(strserialnumber:string){
+await this.playwrightFactory.fill(this.txt_serial_number_in_gold_valuation_certificate,strserialnumber)
+}
+
+async user_enters_particular_description_in_gold_valuation_certificate(strparticular:string){
+await this.playwrightFactory.fill(this.txt_particular_description_in_gold_valuation_certificate,strparticular)
+}
+
+async user_enters_quantity_in_gold_valuation_certificate(strquantity:string){
+await this.playwrightFactory.fill(this.txt_quantity_in_gold_valuation_certificate,strquantity)
+}
+
+async user_enters_gross_weight_in_gold_valuation_certificate(strgrossweight:string){
+await this.playwrightFactory.fill(this.txt_gross_weight_in_gold_valuation_certificate,strgrossweight)
+}
+
+async user_enters_purity_in_gold_valuation_certificate(strpurity:string){
+await this.playwrightFactory.fill(this.txt_purity_in_gold_valuation_certificate,strpurity)
+}
+
+async user_enters_after_verification_of_purity_in_gold_valuation_certificate(strverification:string){
+await this.playwrightFactory.fill(this.txt_after_verification_of_purity_in_gold_valuation_certificate,strverification)
+}
+
+async user_enters_net_weight_in_gold_valuation_certificate(strnetweight:string){
+await this.playwrightFactory.fill(this.txt_net_weight_in_gold_valuation_certificate,strnetweight)
+}
+
+async user_verify_rate_per_grams_in_gold_valuation_certificate(){
+  await expect(this.txt_rate_per_grams_in_gold_valuation_certificate).toBeVisible();
+}
+
+async user_enters_gold_remark_in_gold_valuation_certificate(strgoldremark:string){
+await this.playwrightFactory.fill(this.txt_gold_remark,strgoldremark)
+}
+
+async user_enters_date_of_valuation_in_gold_valuation_certificate(strdateofvaluation:string){
+await this.playwrightFactory.fill(this.txt_date_of_valuation,strdateofvaluation)
+}
+
+async user_enters_gold_valuer_name_in_gold_valuation_certificate(strgoldvaluername:string){
+await this.playwrightFactory.fill(this.txt_gold_valuer_name,strgoldvaluername)
+}
+
+async user_clicks_save_button_in_gold_ornaments_valuation_details(){
+  await this.playwrightFactory.click(this.btn_save_button_for_gold_loan);
+}
+
+async user_clicks_verify_btn_in_gold_ornaments_details(){
+  //await this.page.waitForTimeout(500)
+  await this.playwrightFactory.click(this.btn_gold_ornaments_details_verify_button)
+}
+
+async user_enter_comment_in_branch_manager_recommendation_and_remark(strcomment: string){
+  await this.playwrightFactory.fill(this.txt_branch_manager_recommendation_remark_comment_field, strcomment);
+}
+ 
+async user_enter_name_in_absence_of_branch_manager_field(strnamecomment: string){
+  await this.playwrightFactory.fill(this.txt_name_in_absence_of_branch_manager, strnamecomment);
+}
+ 
+async user_enter_comment_in_absence_of_branch_manager_field(strabsencecomment: string){
+  await this.playwrightFactory.fill(this.txt_comment_in_absence_of_branch_manager, strabsencecomment);
+}
+
+async user_click_verified_btn(){
+  await this.page.waitForTimeout(1000);
+  await this.playwrightFactory.click(this.btn_verified_button);
+}
+ 
+async user_click_reupload_docs_btn(){
+  await this.playwrightFactory.click(this.btn_reupload_docs_button);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 async user_verify_loan_margin(){
   await expect(this.loan_margin).not.toBeEmpty();
 }
 async user_verify_type_of_loan(){
   await expect(this.loan_type).not.toBeEmpty();
 }
+
 async user_verify_type_of_vehical(){
   await expect(this.type_of_vehical).not.toBeEmpty();
 }
 async user_verify_repayment_type(){
   await expect(this.repayment_type).not.toBeEmpty();
-}
-
- async user_clicks_emp_details_add_data_btn(){
-  await this.playwrightFactory.click(this.Emp_details_Add_data_btn);
-}
-
-async user_enters_name_of_firm_field(strName: string){
-await this.playwrightFactory.fill(this.Name_of_firm, strName);
 }
 
 async user_enters_address_of_firm_field(strAdress: string) {
@@ -999,156 +1319,6 @@ async user_verify_added_vehicle_remark(){
 
  
 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-async user_verify_credit_bureau_title(){
-    await expect(this.credit_bureau_title).toBeVisible();
-}
-
-async user_click_credit_bureau_verify_button(){
-  await this.playwrightFactory.click(this.credit_bureau_verify_btn);
-}
-
-async user_enters_name_in_credit_bureau_field(strname: string){
-await this.playwrightFactory.fill(this.name_credit_bureau_field, strname);
-}
-
-async user_select_settled_account(){
-  await this.settled_account.selectOption({label:'Yes'});
-}
-
-async user_enters_date_of_birth(strdob: string){
-await this.playwrightFactory.fill(this.dob_credit_bureau_field, strdob);
-}
-
-async user_select_written_account(){
-  await this.written_account.selectOption({label:'Yes'});
-}
-
-async user_enters_ctc_in_credit_bureau_field(strctc: string){
-await this.playwrightFactory.fill(this.ctc_credit_bureau_field, strctc);
-}
-
-async user_enters_overdue_amount_pending(stroverdue: string){
-await this.playwrightFactory.fill(this.overdue_amount_pending, stroverdue);
-}
-
-async user_enters_credit_score(strcreditscore: string){
-await this.playwrightFactory.fill(this.credit_score, strcreditscore);
-}
-
-async user_select_account_sold(){
-  await this.accound_sold.selectOption({label:'Yes'});
-}
-
-async user_enters_branch_remarks_on_cibil_if_any(strremarkscibil: string){
-await this.playwrightFactory.fill(this.branch_remarks_on_cibil, strremarkscibil);
-}
-
-async user_select_suit_field(){
-  await this.suit_field.selectOption({label:'Yes'});
-}
-
-async user_enters_personal_score(strpersonalscore: string){
-await this.playwrightFactory.fill(this.personal_score, strpersonalscore);
-}
-
-async user_enters_repayment_track(strrepayment: string){
-await this.playwrightFactory.fill(this.repayment_track, strrepayment);
-}
-
-async user_select_wilful_defaulter(){
-  await this.wilful_defaulter.selectOption({label:'Yes'});
-}
-
-async user_click_verify_button_for_credit_bureau(){
-  await this.playwrightFactory.click(this.credit_bureau_verify_btn);
-}
-
-async user_click_add_a_line_for_credit_bureau(){
-  await this.playwrightFactory.click(this.add_a_line_credit_bureau_btn);
-}
-
-async user_enters_bank_loan_account_details(strloanaccount: string){
-await this.playwrightFactory.fill(this.bank_loan_account_details, strloanaccount);
-}
-
-async user_enters_loan_type_in_credit_bureau(strloantype: string){
-await this.playwrightFactory.fill(this.loan_type_credit_bureau, strloantype);
-}
-
-async user_enters_ownership(strownership: string){
-await this.playwrightFactory.fill(this.ownership, strownership);
-}
-
-async user_enters_loan_amount(strloanamount: string){
-await this.playwrightFactory.fill(this.loan_amount, strloanamount);
-}
-
-async user_enters_outstanding_amount(stroutstandingamount: string){
-await this.playwrightFactory.fill(this.outstanding_amount, stroutstandingamount);
-}
-
-async user_enters_emi_interest(stremi: string){
-await this.playwrightFactory.fill(this.emi_interest, stremi);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-async user_click_upload_your_file_button(){
-  await this.page.waitForTimeout(3000);
-  await this.page.evaluate(() => {
-window.scrollBy(1800,2000); // Scroll down
-});
-await this.page.pause();
-await this.page.getByRole('button', { name: 'Upload your file' }).click();
-await this.page.getByRole('button', { name: 'Upload your file' }).setInputFiles('ABC.pdf');
-
-
-  //await this.upload_your_file_credit_bureau_field.setInputFiles('C:/Credit_Bureau/ABC.pdf');
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 async user_verify_name_in_verify_by_coloumn(){
   await expect(this.verify_by_name).toBeVisible();
 }
@@ -1208,49 +1378,8 @@ async user_verify_agriculture_income_ammount(strammount: string){
 async user_verify_agriculture_income_save_btn(){
   await expect(this.agriculture_income_save_btn).toBeVisible()
 }
-async user_click_other_income_details_add_data_btn(){
-  await this.playwrightFactory.click(this.added_other_income_details_add_data_btn);
-}
- 
-async user_click_income_details_add_line_btn(){
-  await this.playwrightFactory.click(this.added_other_income_details_add_line_btn);
-}
-async user_click_income_details_year_field_btn(){
-  await this.playwrightFactory.click(this.added_other_income_details_year_fields_btn);
-}
- 
-async user_select_year_from_income_details(){
-  await this.playwrightFactory.click(this.added_other_income_details_year);
-}
- 
-async user_enter_amount_from_income_details(){
-  await this.playwrightFactory.click(this.added_other_income_details_amount);
-}
- 
-async user_clicks_income_details_save_btn(){
-  await this.playwrightFactory.click(this.added_other_income_details_save_btn);
-}
-async user_verify_other_income_details_data(){
-  await expect(this.verify_other_income_details_data).toBeVisible();
-}
-async user_enter_comment_in_Branch_Manager_Recommendation_and_Remark(strComment: string){
-  await this.playwrightFactory.fill(this.added_branch_manager_recomendation_remark_comment_field, strComment);
-}
- 
-async user_enter_name_in_absence_of_branch_manager_field(strComment: string){
-  await this.playwrightFactory.fill(this.added_name_in_absence_of_branch_manager, strComment);
-}
- 
-async user_enter_comment_in_absence_of_branch_manager_field(strComment: string){
-  await this.playwrightFactory.fill(this.added_comment_in_absence_of_branch_manager, strComment);
-}
-async user_click_verified_btn(){
-  await this.playwrightFactory.click(this.verified_btn);
-}
- 
-async user_click_reupload_docs_btn(){
-  await this.playwrightFactory.click(this.reupload_docs_btn);
-}
+
+
 
 
 
